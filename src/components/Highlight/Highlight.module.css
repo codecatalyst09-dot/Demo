@@ -1,0 +1,8 @@
+.mark {
+  background: rgba(124, 111, 255, 0.28);
+  color: #c4bbff;
+  border-radius: 3px;
+  padding: 0 2px;
+  font-weight: 700;
+  font-style: normal;
+}
